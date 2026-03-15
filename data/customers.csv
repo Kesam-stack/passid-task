@@ -1,0 +1,121 @@
+customer_id,full_name,email,phone,city,state,country_code,occupation,employer,annual_income_estimate,customer_since,risk_segment,kyc_status,synthetic_flag
+CUST00001,Kevin Davis,kevin.davis1@sandbox.passid.test,+1-555-1000-0001,Boston,MA,NG,Delivery Driver,Campus Employment,26400,2023-07-18,low,verified,True
+CUST00002,Michelle Ramirez,michelle.ramirez2@sandbox.passid.test,+1-555-1000-0002,Boston,MA,NG,Retail Associate,Metro Foods,14400,2022-03-03,high,verified,True
+CUST00003,Donna Gonzalez,donna.gonzalez3@sandbox.passid.test,+1-555-1000-0003,Phoenix,AZ,GH,Retail Associate,Lighthouse Analytics,86400,2025-08-23,high,verified,True
+CUST00004,Laura Smith,laura.smith4@sandbox.passid.test,+1-555-1000-0004,Minneapolis,MN,CA,Project Manager,Vertex Retail,50400,2022-11-23,medium,verified,True
+CUST00005,Michael Garcia,michael.garcia5@sandbox.passid.test,+1-555-1000-0005,Seattle,WA,CA,Project Manager,Brightline Services,40800,2022-07-18,low,pending_review,True
+CUST00006,Andrew Davis,andrew.davis6@sandbox.passid.test,+1-555-1000-0006,Charlotte,NC,MX,Accountant,Apex Consulting,14400,2024-02-15,high,verified,True
+CUST00007,Joshua Gonzalez,joshua.gonzalez7@sandbox.passid.test,+1-555-1000-0007,Phoenix,AZ,NG,Accountant,Blue Maple Health,0,2022-05-23,medium,verified,True
+CUST00008,Anthony Moore,anthony.moore8@sandbox.passid.test,+1-555-1000-0008,Miami,FL,IN,Sales Associate,Urban Delivery,40800,2025-07-25,medium,verified,True
+CUST00009,George Jones,george.jones9@sandbox.passid.test,+1-555-1000-0009,Denver,CO,MX,Retail Associate,Vertex Retail,19200,2025-07-24,medium,pending_review,True
+CUST00010,Sarah Scott,sarah.scott10@sandbox.passid.test,+1-555-1001-0010,Atlanta,GA,US,Retail Associate,Apex Consulting,40800,2025-11-03,low,verified,True
+CUST00011,Betty Moore,betty.moore11@sandbox.passid.test,+1-555-1001-0011,New York,NY,CA,Consultant,Independent Contractor,108000,2023-03-09,medium,pending_review,True
+CUST00012,Ryan Robinson,ryan.robinson12@sandbox.passid.test,+1-555-1001-0012,Lawrence,MA,NG,Warehouse Associate,Metro Foods,19200,2023-06-27,medium,pending_review,True
+CUST00013,Kathleen Nguyen,kathleen.nguyen13@sandbox.passid.test,+1-555-1001-0013,Seattle,WA,IN,Healthcare Worker,Lighthouse Analytics,26400,2024-01-12,low,verified,True
+CUST00014,Cynthia Davis,cynthia.davis14@sandbox.passid.test,+1-555-1001-0014,Lawrence,MA,GH,Nurse,Pine Financial,19200,2025-07-09,medium,pending_review,True
+CUST00015,Emily Taylor,emily.taylor15@sandbox.passid.test,+1-555-1001-0015,San Jose,CA,MX,Project Manager,Brightline Services,14400,2022-01-24,medium,verified,True
+CUST00016,Charles Ramirez,charles.ramirez16@sandbox.passid.test,+1-555-1001-0016,Lawrence,MA,GB,Healthcare Worker,Brightline Services,0,2024-07-18,medium,verified,True
+CUST00017,Cynthia Martin,cynthia.martin17@sandbox.passid.test,+1-555-1001-0017,Nashville,TN,PH,Consultant,Vertex Retail,86400,2025-08-01,medium,verified,True
+CUST00018,Andrew King,andrew.king18@sandbox.passid.test,+1-555-1001-0018,Charlotte,NC,CA,Mechanic,North Star Logistics,108000,2022-01-02,low,verified,True
+CUST00019,Ryan Martin,ryan.martin19@sandbox.passid.test,+1-555-1001-0019,Atlanta,GA,PH,Nurse,Blue Maple Health,26400,2022-04-29,medium,verified,True
+CUST00020,Ronald Wright,ronald.wright20@sandbox.passid.test,+1-555-1002-0020,Minneapolis,MN,BR,Warehouse Associate,Vertex Retail,19200,2022-09-15,medium,pending_review,True
+CUST00021,Susan Wright,susan.wright21@sandbox.passid.test,+1-555-1002-0021,Minneapolis,MN,GB,Research Assistant,Independent Contractor,26400,2025-11-13,medium,pending_review,True
+CUST00022,Kathleen King,kathleen.king22@sandbox.passid.test,+1-555-1002-0022,Miami,FL,NG,Nurse,Urban Delivery,26400,2022-09-05,low,verified,True
+CUST00023,Michelle Anderson,michelle.anderson23@sandbox.passid.test,+1-555-1002-0023,Boston,MA,NG,Nurse,North Star Logistics,0,2022-05-26,medium,verified,True
+CUST00024,Paul Thomas,paul.thomas24@sandbox.passid.test,+1-555-1002-0024,Chicago,IL,NG,Warehouse Associate,Vertex Retail,67200,2025-10-02,high,pending_review,True
+CUST00025,Jessica Walker,jessica.walker25@sandbox.passid.test,+1-555-1002-0025,Minneapolis,MN,KE,Teacher,Independent Contractor,26400,2024-04-13,medium,verified,True
+CUST00026,Sandra Clark,sandra.clark26@sandbox.passid.test,+1-555-1002-0026,Miami,FL,US,Research Assistant,Campus Employment,14400,2022-04-21,medium,verified,True
+CUST00027,Jessica Gonzalez,jessica.gonzalez27@sandbox.passid.test,+1-555-1002-0027,Atlanta,GA,IN,Operations Coordinator,Vertex Retail,67200,2025-01-03,medium,pending_review,True
+CUST00028,Jessica Jones,jessica.jones28@sandbox.passid.test,+1-555-1002-0028,Miami,FL,US,Warehouse Associate,Apex Consulting,14400,2025-02-01,low,verified,True
+CUST00029,Amy Thomas,amy.thomas29@sandbox.passid.test,+1-555-1002-0029,Lawrence,MA,BR,Consultant,Apex Consulting,67200,2024-04-12,medium,verified,True
+CUST00030,David Harris,david.harris30@sandbox.passid.test,+1-555-1003-0030,Boston,MA,BR,Accountant,Pine Financial,33600,2024-03-10,high,pending_review,True
+CUST00031,Elizabeth Gonzalez,elizabeth.gonzalez31@sandbox.passid.test,+1-555-1003-0031,Chicago,IL,PH,Warehouse Associate,North Star Logistics,0,2023-03-22,medium,verified,True
+CUST00032,Patricia Nguyen,patricia.nguyen32@sandbox.passid.test,+1-555-1003-0032,Miami,FL,IN,Software Engineer,Metro Foods,86400,2024-10-26,low,verified,True
+CUST00033,Robert Hill,robert.hill33@sandbox.passid.test,+1-555-1003-0033,New York,NY,GH,Teacher,Cloud Harbor,26400,2025-10-14,medium,verified,True
+CUST00034,Carol Garcia,carol.garcia34@sandbox.passid.test,+1-555-1003-0034,Seattle,WA,PH,Healthcare Worker,Urban Delivery,108000,2025-09-08,medium,verified,True
+CUST00035,Brian Lee,brian.lee35@sandbox.passid.test,+1-555-1003-0035,Atlanta,GA,IN,Accountant,Lighthouse Analytics,50400,2023-06-28,medium,verified,True
+CUST00036,James Robinson,james.robinson36@sandbox.passid.test,+1-555-1003-0036,Denver,CO,KE,Warehouse Associate,Summit Education,14400,2025-02-27,high,verified,True
+CUST00037,William Thompson,william.thompson37@sandbox.passid.test,+1-555-1003-0037,Charlotte,NC,CA,Accountant,Vertex Retail,26400,2022-05-21,medium,verified,True
+CUST00038,Carol King,carol.king38@sandbox.passid.test,+1-555-1003-0038,Boston,MA,GB,Teacher,Vertex Retail,86400,2025-09-29,medium,verified,True
+CUST00039,Ryan Miller,ryan.miller39@sandbox.passid.test,+1-555-1003-0039,Phoenix,AZ,GB,Accountant,Cloud Harbor,19200,2025-02-07,medium,verified,True
+CUST00040,Susan Taylor,susan.taylor40@sandbox.passid.test,+1-555-1004-0040,San Jose,CA,US,Nurse,Independent Contractor,33600,2024-09-27,medium,verified,True
+CUST00041,John Smith,john.smith41@sandbox.passid.test,+1-555-1004-0041,Dallas,TX,IN,Freelancer,Metro Foods,33600,2022-09-25,medium,verified,True
+CUST00042,Linda Jones,linda.jones42@sandbox.passid.test,+1-555-1004-0042,Charlotte,NC,MX,Software Engineer,Apex Consulting,19200,2025-11-16,medium,verified,True
+CUST00043,Sandra Rodriguez,sandra.rodriguez43@sandbox.passid.test,+1-555-1004-0043,Boston,MA,US,Sales Associate,Summit Education,40800,2023-09-24,medium,verified,True
+CUST00044,Matthew Scott,matthew.scott44@sandbox.passid.test,+1-555-1004-0044,Charlotte,NC,IN,Retail Associate,Apex Consulting,108000,2024-04-12,medium,verified,True
+CUST00045,Ryan Clark,ryan.clark45@sandbox.passid.test,+1-555-1004-0045,Boston,MA,GH,Retail Associate,Nova Systems,40800,2023-01-03,medium,verified,True
+CUST00046,Anthony Williams,anthony.williams46@sandbox.passid.test,+1-555-1004-0046,Nashville,TN,NG,Freelancer,Urban Delivery,26400,2024-08-21,medium,verified,True
+CUST00047,Joseph Johnson,joseph.johnson47@sandbox.passid.test,+1-555-1004-0047,Philadelphia,PA,CA,Project Manager,Apex Consulting,50400,2023-01-31,low,verified,True
+CUST00048,Matthew Allen,matthew.allen48@sandbox.passid.test,+1-555-1004-0048,Seattle,WA,CA,Student,Blue Maple Health,86400,2025-10-23,medium,verified,True
+CUST00049,Michelle Taylor,michelle.taylor49@sandbox.passid.test,+1-555-1004-0049,Boston,MA,GH,Sales Associate,Campus Employment,108000,2022-08-11,medium,pending_review,True
+CUST00050,Kenneth Allen,kenneth.allen50@sandbox.passid.test,+1-555-1005-0050,New York,NY,NG,Project Manager,North Star Logistics,108000,2024-02-28,medium,verified,True
+CUST00051,Emily Wright,emily.wright51@sandbox.passid.test,+1-555-1005-0051,Philadelphia,PA,CA,Operations Coordinator,Blue Maple Health,26400,2025-10-05,medium,verified,True
+CUST00052,Brian Davis,brian.davis52@sandbox.passid.test,+1-555-1005-0052,Phoenix,AZ,GB,Operations Coordinator,Urban Delivery,86400,2023-09-08,medium,verified,True
+CUST00053,Donna Rodriguez,donna.rodriguez53@sandbox.passid.test,+1-555-1005-0053,Atlanta,GA,IN,Accountant,Pine Financial,50400,2024-05-11,high,verified,True
+CUST00054,Karen Jackson,karen.jackson54@sandbox.passid.test,+1-555-1005-0054,Atlanta,GA,PH,Designer,Lighthouse Analytics,108000,2024-05-30,medium,pending_review,True
+CUST00055,Melissa Wilson,melissa.wilson55@sandbox.passid.test,+1-555-1005-0055,San Jose,CA,KE,Accountant,Metro Foods,19200,2024-08-27,high,verified,True
+CUST00056,Jennifer Thomas,jennifer.thomas56@sandbox.passid.test,+1-555-1005-0056,Philadelphia,PA,NG,Delivery Driver,North Star Logistics,26400,2023-09-28,low,verified,True
+CUST00057,Steven Flores,steven.flores57@sandbox.passid.test,+1-555-1005-0057,Nashville,TN,GH,Consultant,Campus Employment,67200,2022-05-30,medium,pending_review,True
+CUST00058,Betty Thomas,betty.thomas58@sandbox.passid.test,+1-555-1005-0058,Lawrence,MA,KE,Operations Coordinator,Summit Education,0,2025-09-05,medium,pending_review,True
+CUST00059,Patricia Scott,patricia.scott59@sandbox.passid.test,+1-555-1005-0059,Atlanta,GA,IN,Freelancer,Independent Contractor,67200,2022-09-06,high,verified,True
+CUST00060,Ronald Lewis,ronald.lewis60@sandbox.passid.test,+1-555-1006-0060,Denver,CO,MX,Freelancer,Vertex Retail,50400,2024-10-30,medium,pending_review,True
+CUST00061,Thomas Thomas,thomas.thomas61@sandbox.passid.test,+1-555-1006-0061,Nashville,TN,MX,Mechanic,Independent Contractor,33600,2025-07-29,medium,verified,True
+CUST00062,Donald Jones,donald.jones62@sandbox.passid.test,+1-555-1006-0062,Phoenix,AZ,GB,Designer,Urban Delivery,26400,2023-08-09,high,verified,True
+CUST00063,William Martinez,william.martinez63@sandbox.passid.test,+1-555-1006-0063,Atlanta,GA,NG,Nurse,Pine Financial,19200,2024-02-24,medium,verified,True
+CUST00064,Andrew Robinson,andrew.robinson64@sandbox.passid.test,+1-555-1006-0064,Seattle,WA,GH,Research Assistant,Brightline Services,26400,2022-05-08,high,verified,True
+CUST00065,Jeffrey Torres,jeffrey.torres65@sandbox.passid.test,+1-555-1006-0065,Seattle,WA,CA,Accountant,Brightline Services,0,2024-09-03,medium,pending_review,True
+CUST00066,Andrew Wright,andrew.wright66@sandbox.passid.test,+1-555-1006-0066,Minneapolis,MN,BR,Retail Associate,Nova Systems,26400,2025-05-20,medium,pending_review,True
+CUST00067,Mary Harris,mary.harris67@sandbox.passid.test,+1-555-1006-0067,Dallas,TX,IN,Freelancer,Vertex Retail,50400,2025-10-01,high,verified,True
+CUST00068,Jacob Sanchez,jacob.sanchez68@sandbox.passid.test,+1-555-1006-0068,Denver,CO,KE,Operations Coordinator,Vertex Retail,0,2025-03-01,medium,verified,True
+CUST00069,Patricia Taylor,patricia.taylor69@sandbox.passid.test,+1-555-1006-0069,Seattle,WA,BR,Designer,Urban Delivery,26400,2023-11-02,medium,verified,True
+CUST00070,Ronald Clark,ronald.clark70@sandbox.passid.test,+1-555-1007-0070,Chicago,IL,US,Warehouse Associate,North Star Logistics,67200,2022-06-17,medium,verified,True
+CUST00071,Amanda Jones,amanda.jones71@sandbox.passid.test,+1-555-1007-0071,Minneapolis,MN,US,Retail Associate,Summit Education,0,2025-08-27,low,verified,True
+CUST00072,Jessica Rodriguez,jessica.rodriguez72@sandbox.passid.test,+1-555-1007-0072,Miami,FL,PH,Consultant,Lighthouse Analytics,14400,2025-10-03,medium,verified,True
+CUST00073,David Hill,david.hill73@sandbox.passid.test,+1-555-1007-0073,Denver,CO,GB,Teacher,Cloud Harbor,19200,2022-08-23,low,verified,True
+CUST00074,Joshua Harris,joshua.harris74@sandbox.passid.test,+1-555-1007-0074,Seattle,WA,PH,Retail Associate,Blue Maple Health,14400,2023-02-11,medium,verified,True
+CUST00075,Timothy Torres,timothy.torres75@sandbox.passid.test,+1-555-1007-0075,Minneapolis,MN,MX,Operations Coordinator,Independent Contractor,40800,2022-03-26,medium,verified,True
+CUST00076,Paul Perez,paul.perez76@sandbox.passid.test,+1-555-1007-0076,Boston,MA,KE,Operations Coordinator,Urban Delivery,67200,2024-05-10,medium,verified,True
+CUST00077,Sandra Lopez,sandra.lopez77@sandbox.passid.test,+1-555-1007-0077,Phoenix,AZ,PH,Warehouse Associate,Brightline Services,33600,2024-12-04,medium,pending_review,True
+CUST00078,Sandra Nguyen,sandra.nguyen78@sandbox.passid.test,+1-555-1007-0078,Chicago,IL,KE,Project Manager,Lighthouse Analytics,26400,2023-10-23,medium,pending_review,True
+CUST00079,Joshua Flores,joshua.flores79@sandbox.passid.test,+1-555-1007-0079,Philadelphia,PA,US,Mechanic,Apex Consulting,40800,2024-02-16,medium,verified,True
+CUST00080,Kimberly Wilson,kimberly.wilson80@sandbox.passid.test,+1-555-1008-0080,Dallas,TX,GB,Project Manager,Metro Foods,40800,2023-06-14,low,verified,True
+CUST00081,Jennifer Thomas,jennifer.thomas81@sandbox.passid.test,+1-555-1008-0081,Phoenix,AZ,MX,Retail Associate,Campus Employment,67200,2024-04-12,medium,pending_review,True
+CUST00082,Donald Johnson,donald.johnson82@sandbox.passid.test,+1-555-1008-0082,New York,NY,GH,Retail Associate,Nova Systems,26400,2023-08-26,high,verified,True
+CUST00083,Steven Scott,steven.scott83@sandbox.passid.test,+1-555-1008-0083,San Jose,CA,MX,Designer,Urban Delivery,50400,2023-12-06,medium,verified,True
+CUST00084,Karen Taylor,karen.taylor84@sandbox.passid.test,+1-555-1008-0084,Atlanta,GA,CA,Teacher,Campus Employment,26400,2022-09-05,high,verified,True
+CUST00085,Richard Wilson,richard.wilson85@sandbox.passid.test,+1-555-1008-0085,Phoenix,AZ,PH,Healthcare Worker,Cloud Harbor,33600,2024-09-18,medium,verified,True
+CUST00086,Sharon Gonzalez,sharon.gonzalez86@sandbox.passid.test,+1-555-1008-0086,Chicago,IL,IN,Accountant,North Star Logistics,40800,2023-04-11,high,verified,True
+CUST00087,Sarah Williams,sarah.williams87@sandbox.passid.test,+1-555-1008-0087,Boston,MA,IN,Mechanic,Blue Maple Health,33600,2025-02-07,low,verified,True
+CUST00088,Steven Walker,steven.walker88@sandbox.passid.test,+1-555-1008-0088,Miami,FL,US,Project Manager,Apex Consulting,19200,2023-11-29,medium,verified,True
+CUST00089,Jason Jones,jason.jones89@sandbox.passid.test,+1-555-1008-0089,Seattle,WA,PH,Software Engineer,Vertex Retail,14400,2024-10-04,medium,verified,True
+CUST00090,Jennifer Thomas,jennifer.thomas90@sandbox.passid.test,+1-555-1009-0090,New York,NY,PH,Retail Associate,Brightline Services,50400,2025-02-16,high,pending_review,True
+CUST00091,Donald Lewis,donald.lewis91@sandbox.passid.test,+1-555-1009-0091,Chicago,IL,GB,Software Engineer,Cloud Harbor,50400,2025-04-20,low,verified,True
+CUST00092,Kevin Wilson,kevin.wilson92@sandbox.passid.test,+1-555-1009-0092,Chicago,IL,IN,Retail Associate,Vertex Retail,14400,2025-09-14,high,verified,True
+CUST00093,David Smith,david.smith93@sandbox.passid.test,+1-555-1009-0093,Seattle,WA,BR,Accountant,North Star Logistics,108000,2024-07-11,medium,verified,True
+CUST00094,Deborah Jackson,deborah.jackson94@sandbox.passid.test,+1-555-1009-0094,Phoenix,AZ,NG,Project Manager,Brightline Services,14400,2024-07-18,high,verified,True
+CUST00095,Sandra Davis,sandra.davis95@sandbox.passid.test,+1-555-1009-0095,San Jose,CA,GB,Delivery Driver,Blue Maple Health,19200,2023-04-06,low,verified,True
+CUST00096,Timothy Martin,timothy.martin96@sandbox.passid.test,+1-555-1009-0096,Denver,CO,BR,Teacher,Lighthouse Analytics,33600,2025-03-11,medium,pending_review,True
+CUST00097,Sarah Allen,sarah.allen97@sandbox.passid.test,+1-555-1009-0097,San Jose,CA,KE,Software Engineer,Pine Financial,67200,2024-10-08,medium,verified,True
+CUST00098,Mary Garcia,mary.garcia98@sandbox.passid.test,+1-555-1009-0098,Atlanta,GA,PH,Student,Brightline Services,108000,2025-10-12,medium,verified,True
+CUST00099,Ronald Lopez,ronald.lopez99@sandbox.passid.test,+1-555-1009-0099,Miami,FL,GB,Analyst,Cloud Harbor,67200,2024-11-28,medium,pending_review,True
+CUST00100,Jennifer Walker,jennifer.walker100@sandbox.passid.test,+1-555-1010-0100,Dallas,TX,CA,Teacher,Apex Consulting,40800,2024-04-16,medium,verified,True
+CUST00101,Mark Young,mark.young101@sandbox.passid.test,+1-555-1010-0101,Chicago,IL,MX,Software Engineer,Lighthouse Analytics,50400,2025-09-18,low,verified,True
+CUST00102,Thomas Lee,thomas.lee102@sandbox.passid.test,+1-555-1010-0102,New York,NY,US,Warehouse Associate,Lighthouse Analytics,86400,2024-04-07,medium,verified,True
+CUST00103,Richard King,richard.king103@sandbox.passid.test,+1-555-1010-0103,Dallas,TX,BR,Software Engineer,Summit Education,67200,2025-06-29,medium,verified,True
+CUST00104,Amy Jackson,amy.jackson104@sandbox.passid.test,+1-555-1010-0104,Miami,FL,US,Retail Associate,Campus Employment,14400,2024-09-19,medium,verified,True
+CUST00105,Donna Smith,donna.smith105@sandbox.passid.test,+1-555-1010-0105,San Jose,CA,NG,Teacher,Lighthouse Analytics,14400,2024-04-15,low,verified,True
+CUST00106,Kimberly Jackson,kimberly.jackson106@sandbox.passid.test,+1-555-1010-0106,San Jose,CA,BR,Mechanic,Summit Education,50400,2023-07-14,medium,verified,True
+CUST00107,Anthony Gonzalez,anthony.gonzalez107@sandbox.passid.test,+1-555-1010-0107,Charlotte,NC,IN,Nurse,Nova Systems,86400,2025-05-12,medium,verified,True
+CUST00108,Amy Allen,amy.allen108@sandbox.passid.test,+1-555-1010-0108,Chicago,IL,GB,Mechanic,Apex Consulting,33600,2022-01-06,medium,pending_review,True
+CUST00109,Andrew Walker,andrew.walker109@sandbox.passid.test,+1-555-1010-0109,Dallas,TX,MX,Research Assistant,Lighthouse Analytics,86400,2023-11-12,medium,verified,True
+CUST00110,George Thomas,george.thomas110@sandbox.passid.test,+1-555-1011-0110,Denver,CO,GH,Software Engineer,Urban Delivery,26400,2024-02-24,medium,pending_review,True
+CUST00111,Anthony Martinez,anthony.martinez111@sandbox.passid.test,+1-555-1011-0111,Miami,FL,MX,Designer,Apex Consulting,19200,2022-03-17,low,pending_review,True
+CUST00112,Michael King,michael.king112@sandbox.passid.test,+1-555-1011-0112,Charlotte,NC,IN,Operations Coordinator,Apex Consulting,0,2024-07-24,medium,verified,True
+CUST00113,Steven Taylor,steven.taylor113@sandbox.passid.test,+1-555-1011-0113,Dallas,TX,KE,Designer,Apex Consulting,50400,2025-06-30,high,pending_review,True
+CUST00114,Daniel Young,daniel.young114@sandbox.passid.test,+1-555-1011-0114,Nashville,TN,PH,Nurse,Summit Education,0,2025-01-13,medium,verified,True
+CUST00115,Stephanie Garcia,stephanie.garcia115@sandbox.passid.test,+1-555-1011-0115,Seattle,WA,BR,Analyst,Campus Employment,14400,2022-07-21,medium,verified,True
+CUST00116,John Lee,john.lee116@sandbox.passid.test,+1-555-1011-0116,Minneapolis,MN,CA,Sales Associate,Pine Financial,33600,2022-04-25,medium,verified,True
+CUST00117,Emily Clark,emily.clark117@sandbox.passid.test,+1-555-1011-0117,Denver,CO,IN,Analyst,Blue Maple Health,19200,2025-10-28,high,pending_review,True
+CUST00118,Carol Thomas,carol.thomas118@sandbox.passid.test,+1-555-1011-0118,Miami,FL,NG,Freelancer,Independent Contractor,19200,2025-04-09,medium,pending_review,True
+CUST00119,Thomas Smith,thomas.smith119@sandbox.passid.test,+1-555-1011-0119,Charlotte,NC,MX,Analyst,Blue Maple Health,33600,2024-08-10,medium,verified,True
+CUST00120,Michelle Martin,michelle.martin120@sandbox.passid.test,+1-555-1012-0120,Philadelphia,PA,BR,Accountant,Summit Education,33600,2024-05-18,medium,pending_review,True

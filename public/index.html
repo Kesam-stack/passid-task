@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>PASSID Local Sandbox</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="shell">
+    <aside class="panel sidebar">
+      <h1>PASSID Local Sandbox</h1>
+      <p class="muted">Synthetic users, accounts, transactions, and scores for local stress testing.</p>
+
+      <div class="card">
+        <h2>Login</h2>
+        <label>Email</label>
+        <input id="email" value="user086@demo.passid.test" />
+        <label>Password</label>
+        <input id="password" type="password" value="PassidDemo!2026" />
+        <button id="loginBtn">Login</button>
+        <p id="loginStatus" class="muted"></p>
+      </div>
+
+      <div class="card">
+        <h2>Quick users</h2>
+        <div id="quickUsers" class="quick-users"></div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <div class="topbar">
+        <button class="tab active" data-tab="overview">Overview</button>
+        <button class="tab" data-tab="accounts">Accounts</button>
+        <button class="tab" data-tab="transactions">Transactions</button>
+        <button class="tab" data-tab="webhooks">Webhooks</button>
+      </div>
+
+      <section id="overview" class="view active">
+        <div class="grid">
+          <div class="metric"><span>User</span><strong id="mUser">-</strong></div>
+          <div class="metric"><span>PASSID Score</span><strong id="mScore">Calculated in PASSID</strong></div>
+          <div class="metric"><span>Linked Accounts</span><strong id="mLinked">-</strong></div>
+          <div class="metric"><span>Transactions</span><strong id="mTxns">-</strong></div>
+        </div>
+        <div class="two-col">
+          <div class="card"><h2>Profile</h2><pre id="profileBox">Login to load data</pre></div>
+          <div class="card"><h2>Raw Summary (no precomputed score)</h2><pre id="scoreBox">Login to load data</pre></div>
+        </div>
+      </section>
+
+      <section id="accounts" class="view">
+        <div class="card"><h2>Accounts</h2><div id="accountsBox"></div></div>
+      </section>
+
+      <section id="transactions" class="view">
+        <div class="card"><h2>Recent Transactions</h2><div id="txnsBox"></div></div>
+      </section>
+
+      <section id="webhooks" class="view">
+        <div class="card"><h2>Webhook Events</h2><div id="webhooksBox"></div></div>
+      </section>
+    </main>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>

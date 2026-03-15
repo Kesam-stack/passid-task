@@ -1,0 +1,121 @@
+user_id,customer_id,city,state,country_code,occupation,employer,kyc_status,risk_segment,passid_score,synthetic_flag
+USR00001,CUST00001,Boston,MA,NG,Delivery Driver,Campus Employment,verified,low,826,True
+USR00002,CUST00002,Boston,MA,NG,Retail Associate,Metro Foods,verified,high,847,True
+USR00003,CUST00003,Phoenix,AZ,GH,Retail Associate,Lighthouse Analytics,verified,high,793,True
+USR00004,CUST00004,Minneapolis,MN,CA,Project Manager,Vertex Retail,verified,medium,853,True
+USR00005,CUST00005,Seattle,WA,CA,Project Manager,Brightline Services,pending_review,low,769,True
+USR00006,CUST00006,Charlotte,NC,MX,Accountant,Apex Consulting,verified,high,841,True
+USR00007,CUST00007,Phoenix,AZ,NG,Accountant,Blue Maple Health,verified,medium,821,True
+USR00008,CUST00008,Miami,FL,IN,Sales Associate,Urban Delivery,verified,medium,847,True
+USR00009,CUST00009,Denver,CO,MX,Retail Associate,Vertex Retail,pending_review,medium,780,True
+USR00010,CUST00010,Atlanta,GA,US,Retail Associate,Apex Consulting,verified,low,876,True
+USR00011,CUST00011,New York,NY,CA,Consultant,Independent Contractor,pending_review,medium,791,True
+USR00012,CUST00012,Lawrence,MA,NG,Warehouse Associate,Metro Foods,pending_review,medium,790,True
+USR00013,CUST00013,Seattle,WA,IN,Healthcare Worker,Lighthouse Analytics,verified,low,791,True
+USR00014,CUST00014,Lawrence,MA,GH,Nurse,Pine Financial,pending_review,medium,831,True
+USR00015,CUST00015,San Jose,CA,MX,Project Manager,Brightline Services,verified,medium,785,True
+USR00016,CUST00016,Lawrence,MA,GB,Healthcare Worker,Brightline Services,verified,medium,745,True
+USR00017,CUST00017,Nashville,TN,PH,Consultant,Vertex Retail,verified,medium,765,True
+USR00018,CUST00018,Charlotte,NC,CA,Mechanic,North Star Logistics,verified,low,850,True
+USR00019,CUST00019,Atlanta,GA,PH,Nurse,Blue Maple Health,verified,medium,719,True
+USR00020,CUST00020,Minneapolis,MN,BR,Warehouse Associate,Vertex Retail,pending_review,medium,840,True
+USR00021,CUST00021,Minneapolis,MN,GB,Research Assistant,Independent Contractor,pending_review,medium,835,True
+USR00022,CUST00022,Miami,FL,NG,Nurse,Urban Delivery,verified,low,851,True
+USR00023,CUST00023,Boston,MA,NG,Nurse,North Star Logistics,verified,medium,701,True
+USR00024,CUST00024,Chicago,IL,NG,Warehouse Associate,Vertex Retail,pending_review,high,843,True
+USR00025,CUST00025,Minneapolis,MN,KE,Teacher,Independent Contractor,verified,medium,825,True
+USR00026,CUST00026,Miami,FL,US,Research Assistant,Campus Employment,verified,medium,769,True
+USR00027,CUST00027,Atlanta,GA,IN,Operations Coordinator,Vertex Retail,pending_review,medium,747,True
+USR00028,CUST00028,Miami,FL,US,Warehouse Associate,Apex Consulting,verified,low,827,True
+USR00029,CUST00029,Lawrence,MA,BR,Consultant,Apex Consulting,verified,medium,859,True
+USR00030,CUST00030,Boston,MA,BR,Accountant,Pine Financial,pending_review,high,849,True
+USR00031,CUST00031,Chicago,IL,PH,Warehouse Associate,North Star Logistics,verified,medium,810,True
+USR00032,CUST00032,Miami,FL,IN,Software Engineer,Metro Foods,verified,low,803,True
+USR00033,CUST00033,New York,NY,GH,Teacher,Cloud Harbor,verified,medium,758,True
+USR00034,CUST00034,Seattle,WA,PH,Healthcare Worker,Urban Delivery,verified,medium,844,True
+USR00035,CUST00035,Atlanta,GA,IN,Accountant,Lighthouse Analytics,verified,medium,897,True
+USR00036,CUST00036,Denver,CO,KE,Warehouse Associate,Summit Education,verified,high,786,True
+USR00037,CUST00037,Charlotte,NC,CA,Accountant,Vertex Retail,verified,medium,740,True
+USR00038,CUST00038,Boston,MA,GB,Teacher,Vertex Retail,verified,medium,869,True
+USR00039,CUST00039,Phoenix,AZ,GB,Accountant,Cloud Harbor,verified,medium,827,True
+USR00040,CUST00040,San Jose,CA,US,Nurse,Independent Contractor,verified,medium,862,True
+USR00041,CUST00041,Dallas,TX,IN,Freelancer,Metro Foods,verified,medium,805,True
+USR00042,CUST00042,Charlotte,NC,MX,Software Engineer,Apex Consulting,verified,medium,840,True
+USR00043,CUST00043,Boston,MA,US,Sales Associate,Summit Education,verified,medium,827,True
+USR00044,CUST00044,Charlotte,NC,IN,Retail Associate,Apex Consulting,verified,medium,809,True
+USR00045,CUST00045,Boston,MA,GH,Retail Associate,Nova Systems,verified,medium,857,True
+USR00046,CUST00046,Nashville,TN,NG,Freelancer,Urban Delivery,verified,medium,743,True
+USR00047,CUST00047,Philadelphia,PA,CA,Project Manager,Apex Consulting,verified,low,824,True
+USR00048,CUST00048,Seattle,WA,CA,Student,Blue Maple Health,verified,medium,822,True
+USR00049,CUST00049,Boston,MA,GH,Sales Associate,Campus Employment,pending_review,medium,833,True
+USR00050,CUST00050,New York,NY,NG,Project Manager,North Star Logistics,verified,medium,853,True
+USR00051,CUST00051,Philadelphia,PA,CA,Operations Coordinator,Blue Maple Health,verified,medium,749,True
+USR00052,CUST00052,Phoenix,AZ,GB,Operations Coordinator,Urban Delivery,verified,medium,884,True
+USR00053,CUST00053,Atlanta,GA,IN,Accountant,Pine Financial,verified,high,783,True
+USR00054,CUST00054,Atlanta,GA,PH,Designer,Lighthouse Analytics,pending_review,medium,808,True
+USR00055,CUST00055,San Jose,CA,KE,Accountant,Metro Foods,verified,high,836,True
+USR00056,CUST00056,Philadelphia,PA,NG,Delivery Driver,North Star Logistics,verified,low,828,True
+USR00057,CUST00057,Nashville,TN,GH,Consultant,Campus Employment,pending_review,medium,775,True
+USR00058,CUST00058,Lawrence,MA,KE,Operations Coordinator,Summit Education,pending_review,medium,826,True
+USR00059,CUST00059,Atlanta,GA,IN,Freelancer,Independent Contractor,verified,high,751,True
+USR00060,CUST00060,Denver,CO,MX,Freelancer,Vertex Retail,pending_review,medium,750,True
+USR00061,CUST00061,Nashville,TN,MX,Mechanic,Independent Contractor,verified,medium,887,True
+USR00062,CUST00062,Phoenix,AZ,GB,Designer,Urban Delivery,verified,high,783,True
+USR00063,CUST00063,Atlanta,GA,NG,Nurse,Pine Financial,verified,medium,845,True
+USR00064,CUST00064,Seattle,WA,GH,Research Assistant,Brightline Services,verified,high,774,True
+USR00065,CUST00065,Seattle,WA,CA,Accountant,Brightline Services,pending_review,medium,867,True
+USR00066,CUST00066,Minneapolis,MN,BR,Retail Associate,Nova Systems,pending_review,medium,826,True
+USR00067,CUST00067,Dallas,TX,IN,Freelancer,Vertex Retail,verified,high,824,True
+USR00068,CUST00068,Denver,CO,KE,Operations Coordinator,Vertex Retail,verified,medium,744,True
+USR00069,CUST00069,Seattle,WA,BR,Designer,Urban Delivery,verified,medium,799,True
+USR00070,CUST00070,Chicago,IL,US,Warehouse Associate,North Star Logistics,verified,medium,812,True
+USR00071,CUST00071,Minneapolis,MN,US,Retail Associate,Summit Education,verified,low,794,True
+USR00072,CUST00072,Miami,FL,PH,Consultant,Lighthouse Analytics,verified,medium,749,True
+USR00073,CUST00073,Denver,CO,GB,Teacher,Cloud Harbor,verified,low,871,True
+USR00074,CUST00074,Seattle,WA,PH,Retail Associate,Blue Maple Health,verified,medium,898,True
+USR00075,CUST00075,Minneapolis,MN,MX,Operations Coordinator,Independent Contractor,verified,medium,927,True
+USR00076,CUST00076,Boston,MA,KE,Operations Coordinator,Urban Delivery,verified,medium,811,True
+USR00077,CUST00077,Phoenix,AZ,PH,Warehouse Associate,Brightline Services,pending_review,medium,804,True
+USR00078,CUST00078,Chicago,IL,KE,Project Manager,Lighthouse Analytics,pending_review,medium,876,True
+USR00079,CUST00079,Philadelphia,PA,US,Mechanic,Apex Consulting,verified,medium,803,True
+USR00080,CUST00080,Dallas,TX,GB,Project Manager,Metro Foods,verified,low,807,True
+USR00081,CUST00081,Phoenix,AZ,MX,Retail Associate,Campus Employment,pending_review,medium,842,True
+USR00082,CUST00082,New York,NY,GH,Retail Associate,Nova Systems,verified,high,854,True
+USR00083,CUST00083,San Jose,CA,MX,Designer,Urban Delivery,verified,medium,840,True
+USR00084,CUST00084,Atlanta,GA,CA,Teacher,Campus Employment,verified,high,746,True
+USR00085,CUST00085,Phoenix,AZ,PH,Healthcare Worker,Cloud Harbor,verified,medium,775,True
+USR00086,CUST00086,Chicago,IL,IN,Accountant,North Star Logistics,verified,high,838,True
+USR00087,CUST00087,Boston,MA,IN,Mechanic,Blue Maple Health,verified,low,748,True
+USR00088,CUST00088,Miami,FL,US,Project Manager,Apex Consulting,verified,medium,809,True
+USR00089,CUST00089,Seattle,WA,PH,Software Engineer,Vertex Retail,verified,medium,732,True
+USR00090,CUST00090,New York,NY,PH,Retail Associate,Brightline Services,pending_review,high,840,True
+USR00091,CUST00091,Chicago,IL,GB,Software Engineer,Cloud Harbor,verified,low,831,True
+USR00092,CUST00092,Chicago,IL,IN,Retail Associate,Vertex Retail,verified,high,841,True
+USR00093,CUST00093,Seattle,WA,BR,Accountant,North Star Logistics,verified,medium,893,True
+USR00094,CUST00094,Phoenix,AZ,NG,Project Manager,Brightline Services,verified,high,863,True
+USR00095,CUST00095,San Jose,CA,GB,Delivery Driver,Blue Maple Health,verified,low,897,True
+USR00096,CUST00096,Denver,CO,BR,Teacher,Lighthouse Analytics,pending_review,medium,801,True
+USR00097,CUST00097,San Jose,CA,KE,Software Engineer,Pine Financial,verified,medium,866,True
+USR00098,CUST00098,Atlanta,GA,PH,Student,Brightline Services,verified,medium,802,True
+USR00099,CUST00099,Miami,FL,GB,Analyst,Cloud Harbor,pending_review,medium,849,True
+USR00100,CUST00100,Dallas,TX,CA,Teacher,Apex Consulting,verified,medium,800,True
+USR00101,CUST00101,Chicago,IL,MX,Software Engineer,Lighthouse Analytics,verified,low,791,True
+USR00102,CUST00102,New York,NY,US,Warehouse Associate,Lighthouse Analytics,verified,medium,814,True
+USR00103,CUST00103,Dallas,TX,BR,Software Engineer,Summit Education,verified,medium,792,True
+USR00104,CUST00104,Miami,FL,US,Retail Associate,Campus Employment,verified,medium,837,True
+USR00105,CUST00105,San Jose,CA,NG,Teacher,Lighthouse Analytics,verified,low,737,True
+USR00106,CUST00106,San Jose,CA,BR,Mechanic,Summit Education,verified,medium,846,True
+USR00107,CUST00107,Charlotte,NC,IN,Nurse,Nova Systems,verified,medium,836,True
+USR00108,CUST00108,Chicago,IL,GB,Mechanic,Apex Consulting,pending_review,medium,814,True
+USR00109,CUST00109,Dallas,TX,MX,Research Assistant,Lighthouse Analytics,verified,medium,797,True
+USR00110,CUST00110,Denver,CO,GH,Software Engineer,Urban Delivery,pending_review,medium,825,True
+USR00111,CUST00111,Miami,FL,MX,Designer,Apex Consulting,pending_review,low,827,True
+USR00112,CUST00112,Charlotte,NC,IN,Operations Coordinator,Apex Consulting,verified,medium,808,True
+USR00113,CUST00113,Dallas,TX,KE,Designer,Apex Consulting,pending_review,high,817,True
+USR00114,CUST00114,Nashville,TN,PH,Nurse,Summit Education,verified,medium,824,True
+USR00115,CUST00115,Seattle,WA,BR,Analyst,Campus Employment,verified,medium,847,True
+USR00116,CUST00116,Minneapolis,MN,CA,Sales Associate,Pine Financial,verified,medium,732,True
+USR00117,CUST00117,Denver,CO,IN,Analyst,Blue Maple Health,pending_review,high,784,True
+USR00118,CUST00118,Miami,FL,NG,Freelancer,Independent Contractor,pending_review,medium,794,True
+USR00119,CUST00119,Charlotte,NC,MX,Analyst,Blue Maple Health,verified,medium,808,True
+USR00120,CUST00120,Philadelphia,PA,BR,Accountant,Summit Education,pending_review,medium,830,True
